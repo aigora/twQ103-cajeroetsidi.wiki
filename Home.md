@@ -41,6 +41,6 @@ El precio de la actividad será automáticamente descontado del saldo disponible
 Fin del programa. El programa guardará todos los datos guardados durante el programa en el fichero de registro para que cuando se inicie otra vez el programa este no empiece de 0 y tenga datos ya guardados de los usuarios previos. 
 ![](https://github.com/aigora/twQ103-cajeroetsidi/blob/master/pantallazo10.png?raw=true)
 
-Se han utilizado en el programa 2 funciones, una de ellas para contar las cifras de un numero, y otra para saber si un número es decimal o no.
+Se han utilizado en el programa 2 funciones, una de ellas para contar las cifras de un número, y otra para saber si un número es decimal o no.
 
 ![](https://github.com/aigora/twQ103-cajeroetsidi/blob/master/pant%20funciones.png?raw=true)
